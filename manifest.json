@@ -1,36 +1,36 @@
 {
- "version": "1.0.2",
- "base": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.2/",
+ "version": "1.0.3",
+ "base": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/1.0.3/",
  "files": [
   {
    "path": "data/audio.dat",
    "size": 3870109,
    "sha256": "ea2064a8ad04b0375d8200bad96e89563b41dbbfda5b6176e4da5d909de66754",
-   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.1/audio.dat"
+   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.2/audio.dat"
   },
   {
    "path": "data/code.dat",
-   "size": 567929,
-   "sha256": "1876300c776234b38ccce7e545d878481f49a052caf5203f3fd691f1d9f35c0d",
-   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.2/code.dat"
+   "size": 568168,
+   "sha256": "f9ef13aecb9374e1ac7c546f9363aad8537cc285a206ca4cb6f928d4b655a637",
+   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/1.0.3/code.dat"
   },
   {
    "path": "data/people.dat",
    "size": 30402131,
    "sha256": "c1320366b066b96685de59ed5595c39a20f2e2c97935a7cc92c5e2044cf60a6b",
-   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.1/people.dat"
+   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.2/people.dat"
   },
   {
    "path": "data/tex.dat",
    "size": 1751718,
    "sha256": "663da6a11abec4e5405c7a2a1fc92c09793faba00b9608a669a0f0fae7343e83",
-   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.1/tex.dat"
+   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.2/tex.dat"
   },
   {
    "path": "data/world.dat",
    "size": 19964137,
    "sha256": "dc83c18bd1698e89b5807f9f9e4f0e81b5c9cf68097df6e2174cdbdd7f5db37d",
-   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.1/world.dat"
+   "url": "https://github.com/Kaiox1290/cybermasr-releases/releases/download/v1.0.2/world.dat"
   }
  ]
 }
